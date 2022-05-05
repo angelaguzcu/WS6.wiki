@@ -1,1 +1,0 @@
-Data analytic(IoT Platform)
