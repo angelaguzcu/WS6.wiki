@@ -25,8 +25,17 @@ Este tipo de sensores pueden ser utilizados para calcular la altitud con gran pr
 ## Datasheet
 [BME280](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf)
 
-# Embedded System
-## (HW, SW)
+# Embedded System (HW, SW)
+
+## Información
+![sistemasembebidos](https://user-images.githubusercontent.com/51141370/167050291-1bad8047-f8ef-4cda-a4c4-972aa35ebca9.jpg)  
+
+Un sistema embebido es un sistema de computación diseñado para realizar funciones específicas, y cuyos componentes se encuentran integrados en una placa base. El procesamiento central del sistema se lleva a cabo gracias a un microcontrolador, es decir, un microprocesador que incluye además interfaces de entrada/salida, así como una memoria de tamaño reducido en el mismo chip.
+
+Estos sistemas pueden ser programados directamente en el lenguaje ensamblador del microcontrolador o microprocesador o utilizando otros lenguajes como C o C++ mediante compiladores específicos.
+
+Son diseñados generalmente para su utilización en tareas que impliquen una computación en tiempo real, pero también destacan otros casos como son Arduino y Raspberry Pi, cuyo fin está más orientado al diseño y desarrollo de aplicaciones y prototipos con sistemas embebidos desde entornos gráficos.
+
 # Connectivity
 ## (phycomm tech, comm protocol, app protocol)
 # Data analytic
