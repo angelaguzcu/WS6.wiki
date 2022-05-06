@@ -1,7 +1,7 @@
 # Raspberry Pi Azure IoT Online Simulator
 ## Información
-### Ejemplo de simulación por medio de Raspberry Pi, usando un sensor de temperatura y humedad, y un led que simula su funcionamiento.
 <img width="960" alt="rp2" src="https://user-images.githubusercontent.com/56776638/167054223-e2cca766-d899-403b-9497-6d6a0097a2ec.png">
+### Ejemplo de simulación por medio de Raspberry Pi, usando un sensor de temperatura y humedad, y un led que simula su funcionamiento.
 
 # Centro de IoT
 ## Información
