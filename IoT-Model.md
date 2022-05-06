@@ -36,7 +36,28 @@ Estos sistemas pueden ser programados directamente en el lenguaje ensamblador de
 
 Son diseñados generalmente para su utilización en tareas que impliquen una computación en tiempo real, pero también destacan otros casos como son Arduino y Raspberry Pi, cuyo fin está más orientado al diseño y desarrollo de aplicaciones y prototipos con sistemas embebidos desde entornos gráficos.
 
-# Connectivity
-## (phycomm tech, comm protocol, app protocol)
+# Connectivity (phycomm tech, comm protocol, app protocol)
+
+## Phycomm tech
+Es un router inalámbrico (combinado Alámbrico/Inalámbrico) siendo así un dispositivo de conexión de red diseñado específicamente para las pequeñas empresas, oficina y requisitos de red del hogar. Tiene antenas externas que proporcionan un mejor rendimiento inalámbrico, mejores tasas de transmisión, tiene tecnología de la estabilidad que evita automáticamente los conflictos de canal con la función de selección de canal.
+
+### Características
+* Proporciona tasas de transmisión de hasta 300 Mbps
+* Proporciona cinco puertos 10/100Mbps auto-negotiation WAN/LAN
+* Antenas externas que proporcionar señal omnidireccional estable y cobertura inalámbrica superior
+* Se puede controlar a través de una aplicación de gestión remota en el teléfono celular en cualquier momento y en cualquier lugar
+* Desactivación de etiquetado de gestión de terminal: terminales de acceso, red, vigilancia y control de velocidad
+* La interfaz de red puede conectar cualquier dispositivo alámbrico, como un Smart TV, reproductor multimedia, juego de consola o PC a su red Wifi, trabaja como un puente de medios.
+
+## Especificaciones
+* Flash: 32 MB
+* SDRAM: 256 MB
+* Circuito integrado: mt7628nn
+* Botón: WPS & Reset
+* Frecuencia de banda: 2.4 GHz
+* Estándar: IEEE 802.11b/g/n
+* Antenas: 5dBi desmontable omnidireccional × 4
+* Puertos: 1 x 10/100Mbps puerto WAN, LAN 4 x 10/100Mbps puerto.
+
 # Data analytic
 ## (IoT Platform)
