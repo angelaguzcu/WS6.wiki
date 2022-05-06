@@ -138,4 +138,6 @@ A continuación listamos algunos de los protocolos de red más conocidos, según
 * Telnet: Protocolo de telecomunicaciones de red
 
 # Data analytic
-## (IoT Platform)
+
+## Azure
+Azure IoT Hub y Azure Digital Twins proporcionan los bloques de creación para que las empresas construyan soluciones personalizadas para escenarios de IoT complejos. Esta solución es ideal para las empresas que tienen experiencia con dispositivos y soluciones en la nube.
