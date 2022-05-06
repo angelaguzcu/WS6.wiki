@@ -15,7 +15,6 @@
 # Raspberry Pi Azure IoT Online Simulator
 ### Se ingresa la Cadena de conexión principal para que funcione la simulación.
     const connectionString = '[Your IoT hub device connection string]';
-
 ### De esta forma se conecta con el dispositivo de Azure
 
 <img width="948" alt="rp1" src="https://user-images.githubusercontent.com/56776638/167053806-cad6bc91-af10-446f-a25a-b8d13c17c727.png">
