@@ -49,7 +49,7 @@ Es un router inalámbrico (combinado Alámbrico/Inalámbrico) siendo así un dis
 * Desactivación de etiquetado de gestión de terminal: terminales de acceso, red, vigilancia y control de velocidad
 * La interfaz de red puede conectar cualquier dispositivo alámbrico, como un Smart TV, reproductor multimedia, juego de consola o PC a su red Wifi, trabaja como un puente de medios.
 
-## Especificaciones
+### Especificaciones
 * Flash: 32 MB
 * SDRAM: 256 MB
 * Circuito integrado: mt7628nn
@@ -59,17 +59,17 @@ Es un router inalámbrico (combinado Alámbrico/Inalámbrico) siendo así un dis
 * Antenas: 5dBi desmontable omnidireccional × 4
 * Puertos: 1 x 10/100Mbps puerto WAN, LAN 4 x 10/100Mbps puerto.
 
-# Comm protocol
+## Comm protocol
 Un protocolo es un conjunto de reglas: los protocolos de red son estándares y políticas formales, conformados por restricciones, procedimientos y formatos que definen el intercambio de paquetes de información para lograr la comunicación entre dos servidores o más dispositivos a través de una red.
 
 Los protocolos de red incluyen mecanismos para que los dispositivos se identifiquen y establezcan conexiones entre sí, así como reglas de formato que especifican cómo se forman los paquetes y los datos en los mensajes enviados y recibidos. Algunos protocolos admiten el reconocimiento de mensajes y la compresión de datos diseñados para una comunicación de red confiable de alto rendimiento.
 
-## Tipos de protocolos de red
+### Tipos de protocolos de red
 Los protocolos para la transmisión de datos en internet más importantes son TCP (Protocolo de Control de Transmisión) e IP (Protocolo de Internet). De manera conjunta (TCP/IP) podemos enlazar los dispositivos que acceden a la red, algunos otros protocolos de comunicación asociados a internet son POP, SMTP y HTTP.
 
 Estos los utilizamos prácticamente todos los días. Estos protocolos permiten la transmisión de datos desde nuestros dispositivos para navegar a través de los sitios, enviar correos electrónicos, escuchar música online, etc.
 
-## El modelo OSI 
+### El modelo OSI 
 Organiza conceptualmente a las familias de protocolos de red en capas de red específicas. Este Sistema de Interconexión Abierto tiene por objetivo establecer un contexto en el cual basar las arquitecturas de comunicación entre diferentes sistemas.
 
 A continuación listamos algunos de los protocolos de red más conocidos, según las capas del modelo OSI:
